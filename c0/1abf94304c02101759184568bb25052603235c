@@ -1,0 +1,21 @@
+internal/configcat/proxy_profile_resource.go
+  s_f557477b643da6::t_37147734688eaf 232,307
+internal/configcat/proxy_profile_secret_resource.go
+  s_f557477b643da6::t_1cd4b2f5c68e17 138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c01abf94304c02101759184568bb25052603235c",
+  "prompts": {},
+  "sessions": {
+    "s_f557477b643da6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dc3bd31b-ad3b-4acc-98b1-efab46202052",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rafael Pérez <rafael.perez@lansweeper.com>"
+    }
+  }
+}
